@@ -8,6 +8,6 @@ Escuela de Ingeniería en Computadores
 Instituto Tecnológico de Costa Rica  
 
 CE1103 Algoritmos y estructuras de datos  
-Profesor: Lic. Santiago Gamboa  
+Profesor: Lic. Santiago Gamboa Ramírez
 
 II Semestre 2025 – 3/12/2025
