@@ -60,7 +60,7 @@ de mapas para la visualización geográfica.
 ## 2. Diagrama de clases
 
 ![Diagrama de clases principal](Clases-Arbol.png)
-<img width="1733" height="457" alt="Clases Árbol" src="https://github.com/user-attachments/assets/8691412d-6206-46c2-a2b8-4d7aee05b3b8" />
+<img width="1750" height="457" alt="Clases Árbol" src="https://github.com/user-attachments/assets/8691412d-6206-46c2-a2b8-4d7aee05b3b8" />
 
 
 El diagrama de clases muestra solo las clases más importantes del proyecto,
