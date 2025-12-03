@@ -8,9 +8,9 @@ más importantes de la lógica del sistema.
 
 ## 1. Diagrama de arquitectura
 
-![Diagrama de arquitectura del sistema](
-<img width="889" height="426" alt="Arquitectura Árbol" src="https://github.com/user-attachments/assets/847d111f-90eb-4624-965d-b32d6fb6e1bb" />
-)
+![Diagrama de arquitectura del sistema](Arquitectura-Arbol.png)
+<img width="889" height="426" alt="Arquitectura Árbol" src="https://github.com/user-attachments/assets/3d8a26ff-4f41-4d8a-87c2-431421e04da7" />
+
 
 El diagrama de arquitectura muestra el sistema dividido en bloques lógicos que permiten
 entender cómo se relacionan los componentes principales:
@@ -59,9 +59,9 @@ de mapas para la visualización geográfica.
 
 ## 2. Diagrama de clases
 
-![Diagrama de clases principal](
-<img width="1733" height="457" alt="Clases Árbol" src="https://github.com/user-attachments/assets/f49f4215-5014-4336-9424-fa89fd46891b" />
-)
+![Diagrama de clases principal](Clases-Arbol.png)
+<img width="1733" height="457" alt="Clases Árbol" src="https://github.com/user-attachments/assets/8691412d-6206-46c2-a2b8-4d7aee05b3b8" />
+
 
 El diagrama de clases muestra solo las clases más importantes del proyecto,
 agrupadas en dos bloques: **Lógica / Dominio** e **Interfaz (WinForms)**.
