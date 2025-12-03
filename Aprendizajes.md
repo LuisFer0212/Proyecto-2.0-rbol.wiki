@@ -1,4 +1,4 @@
-# Aprendizajes a su vida académica
+# Aprendizajes a la vida académica
 
 La creación de este proyecto permitió a la persona estudiante mejorar diversas habilidades esenciales para su vida académica. Al desarrollar un árbol genealógico y un grafo de residencias, fue necesario crear estructuras de datos personalizadas, como listas enlazadas, colas, árboles y grafos. Esto facilitó una comprensión más profunda de cómo se almacenan y se recorren los datos en memoria, en lugar de limitarse a utilizar herramientas preexistentes.
 
