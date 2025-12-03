@@ -8,7 +8,9 @@ más importantes de la lógica del sistema.
 
 ## 1. Diagrama de arquitectura
 
-![Diagrama de arquitectura del sistema](Arquitectura-Arbol.png)
+![Diagrama de arquitectura del sistema](
+<img width="889" height="426" alt="Arquitectura Árbol" src="https://github.com/user-attachments/assets/847d111f-90eb-4624-965d-b32d6fb6e1bb" />
+)
 
 El diagrama de arquitectura muestra el sistema dividido en bloques lógicos que permiten
 entender cómo se relacionan los componentes principales:
@@ -57,7 +59,9 @@ de mapas para la visualización geográfica.
 
 ## 2. Diagrama de clases
 
-![Diagrama de clases principal](Clases-Arbol.png)
+![Diagrama de clases principal](
+<img width="1733" height="457" alt="Clases Árbol" src="https://github.com/user-attachments/assets/f49f4215-5014-4336-9424-fa89fd46891b" />
+)
 
 El diagrama de clases muestra solo las clases más importantes del proyecto,
 agrupadas en dos bloques: **Lógica / Dominio** e **Interfaz (WinForms)**.
@@ -108,7 +112,6 @@ agrupadas en dos bloques: **Lógica / Dominio** e **Interfaz (WinForms)**.
   Control encargado de representar visualmente el árbol genealógico. Consulta a
   `ArbolGenealogico` para conocer la estructura del árbol y abre
   `GestionarFamilia` cuando el usuario desea agregar un familiar.
-<img width="1733" height="457" alt="Clases Árbol" src="https://github.com/user-attachments/assets/fe3ef73e-3ce3-4d43-83a4-c1499940d0d7" />
 
 - **`GestionarFamilia`**  
   Ventana utilizada para crear o modificar familiares. Trabaja con
@@ -117,8 +120,6 @@ agrupadas en dos bloques: **Lógica / Dominio** e **Interfaz (WinForms)**.
 
 - **`MapaForm`**  
   Interfaz que muestra el mapa con los familiares. Se apoya en
-<img width="889" height="426" alt="Arquitectura Árbol" src="https://github.com/user-attachments/assets/a7f0c3b2-63a8-4545-b695-0208831b19a1" />
-
   `ArbolGenealogico` y `GrafoResidencias` para obtener la lista de personas y
   sus distancias.
 
