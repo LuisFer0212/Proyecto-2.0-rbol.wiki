@@ -89,8 +89,7 @@ _**Instalación**_
 
 _**Pantalla Principal**_
 
-captura de la ventana principal
-
+<img width="709" height="453" alt="image" src="https://github.com/user-attachments/assets/b8fb6104-03e1-43a3-8dd1-fe9b6f831bd8" />
 
 **La pantalla principal contiene:**
 
@@ -118,7 +117,7 @@ _**Gestión de Familiares**_
 
 **Agregar un Familiar**
 
-captura del formulario para agregar familiar
+<img width="402" height="665" alt="image" src="https://github.com/user-attachments/assets/dfc7ff6e-3b3e-4234-afd9-7efb7e7cca9f" />
 
 
 **Para agregar un familiar:**
@@ -151,7 +150,7 @@ captura del formulario para agregar familiar
 
 **Ver Información de un Familiar**
 
-captura del popup con la información del familiar
+<img width="359" height="291" alt="image" src="https://github.com/user-attachments/assets/01721065-a399-4e9a-beb1-bf02c5d3f804" />
 
 
 **Incluye:**
@@ -174,7 +173,7 @@ captura del popup con la información del familiar
 
 **Eliminar Familiar o Todo el Árbol**
 
-captura de confirmación de borrado
+<img width="370" height="157" alt="image" src="https://github.com/user-attachments/assets/d21ea84a-c5ff-4ec9-963c-26812bc2171b" />
 
 
 **Eliminar árbol:**
@@ -191,7 +190,7 @@ captura de confirmación de borrado
 
 **Visualización del Árbol Genealógico**
 
- captura del árbol dibujado
+<img width="219" height="248" alt="image" src="https://github.com/user-attachments/assets/ecfdd002-2c35-4818-b349-947b727cdc0b" />
 
 
 **La vista del árbol muestra:**
@@ -220,8 +219,7 @@ captura de confirmación de borrado
 
 **Mapa de Residencias**
 
-captura del mapa
-
+<img width="646" height="448" alt="image" src="https://github.com/user-attachments/assets/8f6f1093-24f2-4eec-9638-e18bb9dadea1" />
 
 **El mapa muestra:**
 
@@ -245,7 +243,7 @@ captura del mapa
 
 **Estadísticas del Árbol**
 
-captura del módulo de estadísticas
+<img width="401" height="313" alt="image" src="https://github.com/user-attachments/assets/bff08b85-1ef8-4cdc-9399-4d9e7885add7" />
 
 
 **Se muestran:**
